@@ -48,6 +48,13 @@ public class StudentMarkSheetController {
 	public  String  deleteMarks(@RequestParam int id) {
 		return sss.deleteMarks(id);
 		
+		}
+	
+		
+
+	@GetMapping("/get")
+	public String get() {
+		return "hellow";
 	}
 	
 }
